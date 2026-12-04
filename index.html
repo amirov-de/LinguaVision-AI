@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="uz" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1120" />
+    <meta name="description" content="LinguaVision AI — filmlar, interaktiv subtitrlar va mashqlar bilan til o‘rganing." />
+    <link rel="icon" type="image/svg+xml" href="/brand.svg" />
+    <title>LinguaVision AI</title>
+    <!-- file-launch-help:start -->
+    <style>
+      #file-launch-help {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        align-items: center;
+        justify-items: center;
+        overflow: auto;
+        padding: 24px;
+        background: radial-gradient(ellipse at 50% 0%, #232b53, #0b1120 65%);
+        color: #f5f7ff;
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      #file-launch-help section {
+        box-sizing: border-box;
+        width: min(100%, 32rem);
+        padding: clamp(24px, 5vw, 40px);
+        border: 1px solid #344160;
+        border-radius: 18px;
+        background: #162135;
+      }
+      #file-launch-help h1 { margin: 0; font-size: clamp(1.8rem, 6vw, 2.8rem); line-height: 1.2; }
+      #file-launch-help h1 span { color: #67e8f9; }
+      #file-launch-help p { margin: 16px 0 0; color: #d4dcf1; }
+      #file-launch-help a { color: #c7d2fe; text-underline-offset: 0.2em; }
+      #file-launch-help a:focus-visible { outline: 2px solid #67e8f9; outline-offset: 4px; }
+    </style>
+    <!-- file-launch-help:end -->
+  </head>
+  <body>
+    <!-- file-launch-help:start -->
+    <main id="file-launch-help">
+      <section>
+        <h1>LinguaVision <span>AI</span></h1>
+        <p>Loyiha papkasidagi <a href="./LinguaVision.cmd">LinguaVision.cmd</a> faylini ikki marta bosing. Ilova brauzerda avtomatik ochiladi.</p>
+        <p>Boshqa kompyuterga o‘tkazishda butun papkani ko‘chiring.</p>
+      </section>
+    </main>
+    <!-- file-launch-help:end -->
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
